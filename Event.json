@@ -1,0 +1,8 @@
+{
+  "source": ["aws.ec2"],
+  "detail-type": ["EC2 Instance State-change Notification"],
+  "detail": {
+    "state": ["running", "stopped", "rebooting", "stopping", "pending", "shutting-down", "terminated"],
+    "instance-id": ["xyz"]
+  }
+}
